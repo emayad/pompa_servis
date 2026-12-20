@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.db
+*.db-*
+*.sqlite*
+*.zip
+proje-konusmalari.md
+.venv/

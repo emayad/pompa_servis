@@ -1,0 +1,15 @@
+POMPA SERVIS - PAYLASIM DEMOSU
+
+1. ZIP dosyasini bir klasore cikarin.
+2. index.html dosyasini cift tiklayarak tarayicida acin.
+3. Is emri ekleyin, kayitlari duzenleyin, gecmisi ve filtreleri deneyin.
+4. Gorus bildir dugmesinden UI ve UX gorusunuzu kaydedin.
+5. Gorusleri indir dugmesiyle JSON dosyasini alip ekip sorumlusuna iletin.
+
+Demo 40 kurgusal is emri icerir. Degisiklikler tarayicida yerel olarak
+saklanir ve diger kisilerle otomatik paylasilmaz. Tarayici depolamaya izin
+vermiyorsa kayit islemi hata gosterebilir.
+
+Web adresi istenirse index.html statik bir web barindirma hizmetinde
+yayinlanabilir. Bu paket gercek servis verilerini ve Grundfos baglantisini
+icermez.
