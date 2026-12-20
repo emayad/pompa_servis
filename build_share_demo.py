@@ -116,6 +116,9 @@ def build():
     html = html.replace('Grundfos ürün bilgileri bu sürümde elle girilir.', 'Bu demo kurgusal ürün verileri kullanır. Grundfos bağlantısı yoktur.')
     OUT.mkdir(exist_ok=True)
     (OUT / 'index.html').write_text(html, encoding='utf-8')
+    pages = ROOT / 'docs'
+    pages.mkdir(exist_ok=True)
+    (pages / 'index.html').write_text(html, encoding='utf-8')
     print(OUT / 'index.html')
 
 if __name__ == '__main__':
